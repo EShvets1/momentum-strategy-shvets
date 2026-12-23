@@ -1,0 +1,30 @@
+{
+  "eventId": "candle-example-51",
+  "eventType": "market.candle.closed",
+  "schemaVersion": "1.0",
+  "occurredAt": "2026-10-14T08:00:00Z",
+  "correlationId": "run-example-SBER-000051",
+  "causationId": null,
+  "producer": "market-data-loader",
+  "payload": {
+    "runId": "run-example",
+    "groupId": "market",
+    "instrument": {
+      "ticker": "SBER",
+      "figi": "",
+      "currency": "RUB",
+      "lotSize": 10
+    },
+    "timeframe": "1m",
+    "sequenceNumber": 51,
+    "candleTime": "2026-04-01T08:00:00Z",
+    "tradingDate": "2026-04-01",
+    "sessionPhase": "MAIN_SESSION",
+    "open": "281.10",
+    "high": "281.80",
+    "low": "280.90",
+    "close": "281.40",
+    "volume": 150000,
+    "isWarmup": false
+  }
+}
